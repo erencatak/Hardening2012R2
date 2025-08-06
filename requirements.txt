@@ -1,0 +1,14 @@
+# requirements.txt
+# AD Hardening Tool Dependencies
+
+# GUI Framework
+customtkinter>=5.2.0
+
+# Windows Remote Management
+pywinrm>=0.4.3
+
+# Additional dependencies that might be needed
+# requests>=2.28.0
+# urllib3>=1.26.0
+# six>=1.16.0
+# xmltodict>=0.13.0
