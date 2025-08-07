@@ -17,11 +17,12 @@ Active Directory güvenlik ayarlarını uzaktan yönetmek için geliştirilmiş 
 
 1. [Kurulum](#kurulum)
 2. [Kullanım](#kullanım)
-3. [Güvenlik Ayarları](#güvenlik-ayarları)
-4. [Mimari](#mimari)
-5. [API Referansı](#api-referansı)
-6. [Katkıda Bulunma](#katkıda-bulunma)
-7. [Lisans](#lisans)
+3. [Test](#test-yada-geliştiriciler-icin)
+4. [Güvenlik Ayarları](#güvenlik-ayarları)
+5. [Mimari](#mimari)
+6. [API Referansı](#api-referansı)
+7. [Katkıda Bulunma](#katkıda-bulunma)
+8. [Lisans](#lisans)
 
 ## 🚀 Kurulum
 
@@ -65,6 +66,35 @@ python main.py
 1. **Komut** butonuna tıklayın
 2. PowerShell komutlarını çalıştırın
 3. Sonuçları gerçek zamanlı görün
+
+
+## 🧪 Test Ortamı
+
+### Windows Server 2012 R2 Core Test Sunucusu
+
+### Bu uygulamayı test etmek ve geliştirmek isteyenler için **ZeroTier** üzerinden erişilebilir bir Windows Server 2012 R2 test ortamı mevcuttur . 
+
+#### 🔧 Test Ortamı Özellikleri:
+- **İşletim Sistemi**: Windows Server 2012 R2 Core
+- **Ağ Erişimi**: ZeroTier 
+- **WinRM**: Aktif ve yapılandırılmış
+- **Test Hesabı**: Administrator
+- **Uptime**: Linkedinden Iletişime Geçin
+
+#### 🎯 Test Senaryoları:
+- ✅ Network discovery testi
+- ✅ WinRM bağlantısının testi
+- ✅ Hardening işlemleri
+- ✅ PowerShell komutlarına göz atma (2012R2'deki değişikliklere göz atmak isteyenler için)
+- ✅ Hata durumlarının analizleri
+- ✅ Performance testing
+
+#### 🤝 Test Ortamına Erişim
+
+Test ortamında uygulamayı denemek yada kendi geliştirmenizi yapmak isterseniz:
+
+**LinkedIn üzerinden iletişime geçin**: [Eren Çatak - LinkedIn Profil](https://www.linkedin.com/in/erencatak/)
+
 
 ## 🔒 Güvenlik Ayarları
 
@@ -491,3 +521,4 @@ Proje Linki: [https://github.com/shecker/ad-hardening-tool](https://github.com/s
 ---
 
 ⭐ Bu projeyi beğendiyseniz star vermeyi unutmayın!
+
